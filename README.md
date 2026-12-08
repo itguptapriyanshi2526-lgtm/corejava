@@ -1,6 +1,6 @@
 <!-- TOP ANIMATED HERO BANNER (Twinkling & Wave Effect) -->
 <div align="center">
-  <img src="https://vercel.app" width="100%"/>
+  <img src="https://static.vecteezy.com/system/resources/thumbnails/038/962/461/small/ai-generated-caucasian-successful-confident-young-businesswoman-ceo-boss-bank-employee-worker-manager-with-arms-crossed-in-formal-wear-isolated-in-white-background-photo.jpg" width="100%"/>
 </div>
 
 <!-- SLIDESHOW TYPING ANIMATION -->
