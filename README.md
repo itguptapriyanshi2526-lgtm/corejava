@@ -1,16 +1,16 @@
-<!-- TOP ANIMATED HERO BANNER (Web Design Wave Effect) -->
+<!-- TOP ANIMATED HERO BANNER (Twinkling & Wave Effect) -->
 <div align="center">
   <img src="https://vercel.app" width="100%"/>
 </div>
 
-<!-- TYPING ANIMATION SUBHEADER -->
+<!-- SLIDESHOW TYPING ANIMATION -->
 <div align="center">
   <img src="https://demolab.com" alt="Typing SVG" />
 </div>
 
 <br>
 
-<!-- FLOATING TECH BADGES -->
+<!-- PROFILE & TECH BADGES -->
 <div align="center">
   <img src="https://shields.io" />
   <img src="https://shields.io" />
@@ -18,10 +18,21 @@
   <img src="https://shields.io" />
 </div>
 
+<br>
+
+<!-- DEVELOPER INFO CARD -->
+<div align="center">
+
+| 👩‍💻 Name | 🎓 Course | 💻 Role | ☕ Focus |
+| :---: | :---: | :---: | :---: |
+| **Priyanshi Gupta** | **BSc IT** | **Software Developer** | **Core Java & DSA** |
+
+</div>
+
 ---
 
-<!-- INTERACTIVE ACCORDION (Web Design Dropdown Effect) -->
-### 📂 Interactive Syllabus (Click to Expand)
+<!-- INTERACTIVE ACCORDION SYLLABUS -->
+### 📂 Interactive Core Java Syllabus (Click to Expand)
 
 <details>
 <summary><b>🟢 Module 01: Java Fundamentals & Basics</b> <i>(Click to open)</i></summary>
@@ -57,21 +68,20 @@
 
 ---
 
-<!-- ANIMATED DIVIDER LINE -->
-<img src="https://githubusercontent.com" width="100%">
-
 ### ⚡ Quick Start (Run Locally)
 
 ```bash
-# Repository clone karein
+# 1. Repository clone karein
 git clone https://github.com
 
-# Folder mein jayein aur run karein
+# 2. Folder mein jayein aur Java file run karein
 cd YOUR_REPO_NAME
 javac Main.java && java Main
 ```
 
-<!-- ANIMATED FOOTER WAVE -->
+---
+
+<!-- ANIMATED FOOTER WAVE WITH CREDIT -->
 <div align="center">
   <img src="https://vercel.app" width="100%"/>
 </div>
