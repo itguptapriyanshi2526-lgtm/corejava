@@ -5,7 +5,7 @@
 
 <!-- SLIDESHOW TYPING ANIMATION -->
 <div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuM2v6x3YGK3CuYzLMbUO3wQMI3R14Dz6nsEAsf5diRw&s=10" alt="Typing SVG" />
 </div>
 
 <br>
