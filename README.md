@@ -1,68 +1,77 @@
+<!-- TOP ANIMATED HERO BANNER (Web Design Wave Effect) -->
 <div align="center">
-  
-  <!-- Animated Typing Header -->
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+  <img src="https://vercel.app" width="100%"/>
+</div>
 
-  <!-- Animated Java GIF -->
-  <img src="https://giphy.com" width="350" alt="Coding Animation"/>
+<!-- TYPING ANIMATION SUBHEADER -->
+<div align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</div>
 
-  <br><br>
+<br>
 
-  <!-- Dynamic Badges -->
-  <p>
-    <img src="https://shields.io" alt="Java Badge"/>
-    <img src="https://shields.io" alt="JDK Version"/>
-    <img src="https://shields.io" alt="Status"/>
-  </p>
-
+<!-- FLOATING TECH BADGES -->
+<div align="center">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
 </div>
 
 ---
 
-### 🚀 About This Repository
-Is repository mein **Core Java** ke sabhi basic se lekar advanced concepts ke codes, notes, aur practice problems hain. Agar aap Java seekh rahe hain ya interview ki taiyari kar rahe hain, toh yeh repo aapke liye best hai!
+<!-- INTERACTIVE ACCORDION (Web Design Dropdown Effect) -->
+### 📂 Interactive Syllabus (Click to Expand)
+
+<details>
+<summary><b>🟢 Module 01: Java Fundamentals & Basics</b> <i>(Click to open)</i></summary>
+<br>
+<blockquote>
+  <b>Topics Covered:</b> JVM Architecture, Variables, Data Types, Operators, Control Statements, Loops, Arrays, aur String Handling.
+</blockquote>
+</details>
+
+<details>
+<summary><b>🟡 Module 02: Object-Oriented Programming (OOPs)</b> <i>(Click to open)</i></summary>
+<br>
+<blockquote>
+  <b>Topics Covered:</b> Classes & Objects, Constructors, Inheritance, Polymorphism, Abstraction, Encapsulation, aur Interfaces.
+</blockquote>
+</details>
+
+<details>
+<summary><b>🟠 Module 03: Exception Handling & File I/O</b> <i>(Click to open)</i></summary>
+<br>
+<blockquote>
+  <b>Topics Covered:</b> <code>try-catch-finally</code>, <code>throw</code> vs <code>throws</code>, Custom Exceptions, Byte & Character Streams.
+</blockquote>
+</details>
+
+<details>
+<summary><b>🔴 Module 04: Collections Framework & Multithreading</b> <i>(Click to open)</i></summary>
+<br>
+<blockquote>
+  <b>Topics Covered:</b> <code>ArrayList</code>, <code>LinkedList</code>, <code>HashMap</code>, <code>HashSet</code>, Thread Lifecycle, Synchronization, aur Java 8 Streams.
+</blockquote>
+</details>
 
 ---
 
-### 🗺️ Learning Roadmap & Topics Covered
+<!-- ANIMATED DIVIDER LINE -->
+<img src="https://githubusercontent.com" width="100%">
 
-| Module | Topic | Status | Key Concepts |
-| :--- | :--- | :---: | :--- |
-| **01** | **Java Basics** | ✅ | Variables, Data Types, Loops, Arrays, Strings |
-| **02** | **OOPs Concepts** | ✅ | Inheritance, Polymorphism, Encapsulation, Abstraction |
-| **03** | **Exception Handling** | ✅ | `try-catch`, `throw`, `throws`, Custom Exceptions |
-| **04** | **Collections Framework** | 🔄 | `ArrayList`, `HashMap`, `HashSet`, `LinkedList` |
-| **05** | **Multithreading** | 🔄 | `Thread` class, `Runnable`, Synchronization |
-| **06** | **Java 8+ Features** | ⏳ | Lambda Expressions, Stream API, Functional Interfaces |
-
-*(✅ = Completed | 🔄 = In Progress | ⏳ = Upcoming)*
-
----
-
-### 💻 How to Run These Codes?
-
-Apne system par kisi bhi Java file ko run karne ke liye niche diye gaye steps follow karein:
+### ⚡ Quick Start (Run Locally)
 
 ```bash
-# 1. Repository ko clone karein
+# Repository clone karein
 git clone https://github.com
 
-# 2. Folder ke andar jayein
-cd YOUR_REPO_NAME/Topic_Folder
-
-# 3. Java file ko compile karein
-javac FileName.java
-
-# 4. Compiled code ko run karein
-java FileName
+# Folder mein jayein aur run karein
+cd YOUR_REPO_NAME
+javac Main.java && java Main
 ```
 
----
-
+<!-- ANIMATED FOOTER WAVE -->
 <div align="center">
-  <h3>☕ Happy Coding! Keep Building! 🚀</h3>
-  <!-- Animated Wave Footer -->
   <img src="https://vercel.app" width="100%"/>
 </div>
